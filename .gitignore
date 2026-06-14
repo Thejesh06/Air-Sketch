@@ -1,0 +1,10 @@
+# Virtual environment
+Lib/
+Scripts/
+*.pth
+pyvenv.cfg
+__pycache__/
+*.pyc
+
+# User-generated output
+saved_sketches/
